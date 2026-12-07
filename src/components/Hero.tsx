@@ -61,20 +61,17 @@ export default function Hero() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0e7490] opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-[#0e7490]" />
                 </span>
-                Full-Stack Developer • Software Engineer • 3+ Years Experience
+                Full-Stack Developer • 3+ Years Experience
               </div>
             </ScrollReveal>
 
             <ScrollReveal direction="up" delay={80} duration={650}>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#0b1221] leading-[1.1] mb-4">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#0b1221] leading-[1.1] mb-6">
                 Hi, I&apos;m{' '}
                 <span className="bg-gradient-to-r from-[#0e7490] via-[#0369a1] to-[#1d2b53] bg-clip-text text-transparent">
                   Durgesh Suryawanshi
                 </span>
               </h1>
-              <p className="text-base sm:text-lg font-bold text-[#0e7490] mb-5 tracking-tight">
-                Full-Stack, Frontend &amp; Backend Software Developer — React.js, Next.js &amp; Node.js
-              </p>
             </ScrollReveal>
 
             <ScrollReveal direction="up" delay={160} duration={650}>
