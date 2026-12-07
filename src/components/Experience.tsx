@@ -55,11 +55,26 @@ export default function Experience() {
       period: '2024 - 2025',
       current: false,
       details: [
-        'Developed and maintained client web applications with a focus on Full-Stack Development, Performance Optimization, and SEO.',
-        'Improved search engine visibility through Structured Metadata, SEO Optimization, and Indexing Strategies.',
-        'Optimized Application Load Times, Frontend Performance, and Web Responsiveness.',
-        'Performed Production Debugging and Bug Fixing to improve application reliability.',
-        'Developed new application features and enhanced existing functionality.',
+        {
+          lead: 'Backend Development:',
+          text: 'Developed backend features and REST APIs for client web applications using Node.js.',
+        },
+        {
+          lead: 'API Integration:',
+          text: 'Implemented backend functionality and integrated APIs to support frontend application requirements.',
+        },
+        {
+          lead: 'Performance Optimization:',
+          text: 'Improved application response times through code optimization and database query tuning.',
+        },
+        {
+          lead: 'Production Debugging:',
+          text: 'Identified, debugged, and resolved production issues to improve application stability and reliability.',
+        },
+        {
+          lead: 'Code Quality:',
+          text: 'Focused on writing maintainable backend code and improving overall application performance.',
+        },
       ],
     },
   ];
