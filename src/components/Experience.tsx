@@ -9,11 +9,30 @@ export default function Experience() {
       period: 'June 2026 - Present',
       current: true,
       details: [
-        'Worked on Nexora, improving application performance, reducing application latency, and enhancing frontend responsiveness.',
-        'Managed AWS EC2 infrastructure, website hosting, and deployment across AWS and GoDaddy platforms.',
-        'Integrated payment gateways and maintained live production websites.',
-        'Designed, developed, and deployed 3 websites end-to-end.',
-        'Implemented Technical SEO, Metadata Optimization, and Search Engine Indexing strategies to improve organic search visibility.',
+        {
+          lead: 'Architecture & Performance:',
+          text: 'Improved Nexora performance using MVC architecture, Redis caching and MongoDB query optimisation across 2.5M+ records.',
+        },
+        {
+          lead: 'Database & Cloud:',
+          text: 'Optimised database indexing and aggregation pipelines; managed AWS EC2 infrastructure and deployments.',
+        },
+        {
+          lead: 'UI/UX & Development:',
+          text: 'Designed, developed and deployed 3 websites end-to-end, including responsive UI and frontend architecture.',
+        },
+        {
+          lead: 'Backend & Integration:',
+          text: 'Developed REST APIs, managed database operations and integrated ICICI Payment Gateway with transaction verification and receipt generation.',
+        },
+        {
+          lead: 'SEO & Organic Growth:',
+          text: 'Implemented technical SEO, metadata optimisation, structured data, Google indexing and organic search improvements.',
+        },
+        {
+          lead: 'Deployment & Support:',
+          text: 'Managed AWS and GoDaddy deployments, production debugging, performance optimisation and ongoing maintenance.',
+        },
       ],
     },
     {
@@ -101,10 +120,21 @@ export default function Experience() {
                     {exp.details.map((detail, detailIndex) => (
                       <li
                         key={detailIndex}
-                        className="text-sm sm:text-[15px] text-[#526075] flex items-start gap-2.5 leading-relaxed"
+                        className="text-sm sm:text-[15px] text-[#334155] flex items-start gap-2.5 leading-relaxed"
                       >
                         <CheckCircle2 className="w-4 h-4 text-[#0e7490] shrink-0 mt-1" />
-                        <span>{detail}</span>
+                        <span>
+                          {typeof detail === 'string' ? (
+                            detail
+                          ) : (
+                            <>
+                              <strong className="font-semibold text-[#0b1221]">
+                                {detail.lead}
+                              </strong>{' '}
+                              {detail.text}
+                            </>
+                          )}
+                        </span>
                       </li>
                     ))}
                   </ul>
