@@ -41,12 +41,30 @@ export default function Experience() {
       period: '2025 - June 2026',
       current: false,
       details: [
-        'Built a Full-Stack SaaS Application from scratch to digitize seafood B2B negotiation workflows.',
-        'Developed backend services, including REST API Design, Database Schema Design, and Business Logic Implementation.',
-        'Implemented Role-Based Access Control (RBAC) for user authentication, authorization, roles, and permissions.',
-        'Designed and maintained Multi-Tenant Architecture to ensure secure data management across multiple clients.',
-        'Performed Production Debugging, Performance Optimization, and Issue Resolution to improve application stability.',
-        'Delivered end-to-end features across Frontend Development and Backend Development.',
+        {
+          lead: 'Full-Stack SaaS:',
+          text: 'Built a Full-Stack SaaS Application from scratch to digitize seafood B2B negotiation workflows.',
+        },
+        {
+          lead: 'Backend & Schema Design:',
+          text: 'Developed backend services, including REST API Design, Database Schema Design, and Business Logic Implementation.',
+        },
+        {
+          lead: 'Security & RBAC:',
+          text: 'Implemented Role-Based Access Control (RBAC) for user authentication, authorization, roles, and permissions.',
+        },
+        {
+          lead: 'Multi-Tenant Architecture:',
+          text: 'Designed and maintained Multi-Tenant Architecture to ensure secure data management across multiple clients.',
+        },
+        {
+          lead: 'Debugging & Performance:',
+          text: 'Performed Production Debugging, Performance Optimization, and Issue Resolution to improve application stability.',
+        },
+        {
+          lead: 'End-to-End Delivery:',
+          text: 'Delivered end-to-end features across Frontend Development and Backend Development.',
+        },
       ],
     },
     {
