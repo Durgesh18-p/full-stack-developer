@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { ArrowRight, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -65,10 +65,9 @@ export default function Navigation() {
           <div className="flex items-center gap-3">
             <a
               href="#contact"
-              className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#0e7490] hover:bg-[#155e75] text-white text-sm font-semibold shadow-sm hover:shadow-md hover:shadow-[#0e7490]/25 transition-all duration-300 hover:-translate-y-0.5"
+              className="hidden sm:inline-flex items-center px-5 py-2.5 rounded-full bg-[#0e7490] hover:bg-[#155e75] text-white text-sm font-semibold shadow-sm hover:shadow-md hover:shadow-[#0e7490]/25 transition-all duration-300 hover:-translate-y-0.5"
             >
               Get in Touch
-              <ArrowRight className="w-4 h-4" />
             </a>
 
             <button
@@ -99,10 +98,9 @@ export default function Navigation() {
           <a
             href="#contact"
             onClick={() => setMobileOpen(false)}
-            className="mt-2 flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-[#0e7490] text-white text-sm font-semibold"
+            className="mt-2 flex items-center justify-center w-full px-4 py-2.5 rounded-full bg-[#0e7490] text-white text-sm font-semibold"
           >
             Get in Touch
-            <ArrowRight className="w-4 h-4" />
           </a>
         </div>
       )}

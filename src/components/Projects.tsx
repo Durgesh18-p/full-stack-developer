@@ -274,7 +274,7 @@ export default function Projects() {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#0e7490] hover:bg-[#155e75] text-white text-xs font-semibold shadow-xs hover:shadow-md transition-all duration-200 shrink-0"
                       >
-                        Live Site
+                        Watch It Live
                         <ExternalLink className="w-3.5 h-3.5" />
                       </a>
                     )}

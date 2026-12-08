@@ -1,4 +1,4 @@
-import { ArrowRight, Layers, ShieldCheck, Zap, Sparkles } from 'lucide-react';
+import { ExternalLink, Layers, ShieldCheck, Zap, Sparkles } from 'lucide-react';
 import { ScrollReveal } from './ScrollReveal';
 import { TechIcon } from './TechIcons';
 
@@ -61,7 +61,7 @@ export default function Hero() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0e7490] opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-[#0e7490]" />
                 </span>
-                Full-Stack Developer • 3+ Years Experience
+                Full-Stack Developer
               </div>
             </ScrollReveal>
 
@@ -114,16 +114,25 @@ export default function Hero() {
               <div className="flex flex-wrap items-center gap-4 mb-10">
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#0e7490] hover:bg-[#155e75] text-white font-semibold shadow-md shadow-[#0e7490]/20 hover:shadow-lg hover:shadow-[#0e7490]/30 transition-all duration-300 hover:-translate-y-0.5"
+                  className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#0e7490] hover:bg-[#155e75] text-white font-semibold shadow-md shadow-[#0e7490]/20 hover:shadow-lg hover:shadow-[#0e7490]/30 transition-all duration-300 hover:-translate-y-0.5"
                 >
                   Get In Touch
-                  <ArrowRight className="w-4 h-4" />
                 </a>
                 <a
                   href="#projects"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white border border-slate-300 hover:border-[#0e7490] text-[#0b1221] hover:text-[#0e7490] font-semibold shadow-xs transition-all duration-300 hover:-translate-y-0.5"
+                  className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-white border border-slate-300 hover:border-[#0e7490] text-[#0b1221] hover:text-[#0e7490] font-semibold shadow-xs transition-all duration-300 hover:-translate-y-0.5"
                 >
                   View Projects
+                </a>
+                <a
+                  href="https://github.com/durgeshsuryawanshi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white border border-slate-300 hover:border-[#0b1221] text-[#0b1221] font-semibold shadow-xs transition-all duration-300 hover:-translate-y-0.5"
+                >
+                  <TechIcon name="GitHub" className="w-4 h-4" />
+                  GitHub
+                  <ExternalLink className="w-4 h-4" />
                 </a>
               </div>
             </ScrollReveal>
